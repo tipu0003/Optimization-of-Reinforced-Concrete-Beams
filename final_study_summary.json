@@ -1,0 +1,122 @@
+{
+  "timestamp": "2026-03-24T06:53:48.003589",
+  "final_surrogate_name": "CatBoost",
+  "final_optimizer_name": "NSGA-II",
+  "calibrated_beta": 1.8352498624894813,
+  "validation_scenario_name": "Scenario_C_Q85",
+  "top3_shap_features": [
+    "Longitudinal_Reinforcement_Ratio_percent",
+    "Section_Area_mm2",
+    "Concrete_Compressive_Strength_MPa"
+  ],
+  "final_surrogate_external_test": {
+    "R2": 0.9985854002,
+    "RMSE": 27.6263326526,
+    "MAE": 21.7755105107,
+    "MAPE": 0.5822463376,
+    "Model": "CatBoost",
+    "Test_Size": 647,
+    "Fit_Predict_Elapsed_Sec": 0.9887404442,
+    "Mean_Rank": 1.0,
+    "Calibrated_Beta": 1.8352498625,
+    "Best_Params_JSON": "{\"iterations\": 350, \"depth\": 4, \"learning_rate\": 0.13294572005333244, \"l2_leaf_reg\": 0.010183876862471823, \"random_strength\": 0.06771333176756524, \"bagging_temperature\": 0.2521295195019052, \"border_count\": 178}",
+    "Top_SHAP_Feature_1": "Longitudinal_Reinforcement_Ratio_percent",
+    "Top_SHAP_Feature_2": "Section_Area_mm2",
+    "Top_SHAP_Feature_3": "Concrete_Compressive_Strength_MPa"
+  },
+  "final_optimizer_standard_summary": {
+    "Algorithm": "NSGA-II",
+    "Mean_Rank_HV": 2.25,
+    "Mean_Rank_IGD": 2.625,
+    "Mean_Rank_Spacing": 2.625,
+    "Mean_Rank_Runtime": 1.0,
+    "Overall_Mean_Rank": 2.125
+  },
+  "final_optimizer_rc_summary": [
+    {
+      "Scenario": "Scenario_A_Q50",
+      "Algorithm": "NSGA-II",
+      "HV_Mean": 50978.0764869344,
+      "HV_Std": 800.2373377897,
+      "IGD_Mean": 10.3106225385,
+      "IGD_Std": 0.7689068422,
+      "Spacing_Mean": 10.7543245448,
+      "Spacing_Std": 1.09630837,
+      "Feasibility_Mean": 1.0,
+      "Runtime_Mean_Sec": 5.783396252,
+      "Best_P_rob_Mean": 6214.7420363835
+    },
+    {
+      "Scenario": "Scenario_B_Q70",
+      "Algorithm": "NSGA-II",
+      "HV_Mean": 33405.213361928,
+      "HV_Std": 365.9830051571,
+      "IGD_Mean": 9.5394041403,
+      "IGD_Std": 0.5358557091,
+      "Spacing_Mean": 9.0779695197,
+      "Spacing_Std": 0.9396632696,
+      "Feasibility_Mean": 1.0,
+      "Runtime_Mean_Sec": 5.8234534264,
+      "Best_P_rob_Mean": 6215.1833209802
+    },
+    {
+      "Scenario": "Scenario_C_Q85",
+      "Algorithm": "NSGA-II",
+      "HV_Mean": 18989.1317228191,
+      "HV_Std": 193.4006747547,
+      "IGD_Mean": 8.870115058,
+      "IGD_Std": 0.9087510294,
+      "Spacing_Mean": 7.6395091592,
+      "Spacing_Std": 0.8911542715,
+      "Feasibility_Mean": 1.0,
+      "Runtime_Mean_Sec": 5.7749840895,
+      "Best_P_rob_Mean": 6215.9927085005
+    }
+  ],
+  "standard_benchmark_best_overall": {
+    "Algorithm": "NSGA-II",
+    "Mean_Rank_HV": 2.25,
+    "Mean_Rank_IGD": 2.625,
+    "Mean_Rank_Spacing": 2.625,
+    "Mean_Rank_Runtime": 1.0,
+    "Overall_Mean_Rank": 2.125
+  },
+  "rc_scenario_best_algorithms": [
+    {
+      "Scenario": "Scenario_A_Q50",
+      "Best_Algorithm": "NSGA-II",
+      "Best_HV_Mean": 50978.0764869344
+    },
+    {
+      "Scenario": "Scenario_B_Q70",
+      "Best_Algorithm": "NSGA-II",
+      "Best_HV_Mean": 33405.213361928
+    },
+    {
+      "Scenario": "Scenario_C_Q85",
+      "Best_Algorithm": "NSGA-II",
+      "Best_HV_Mean": 18989.1317228191
+    }
+  ],
+  "validation_summary": {
+    "Completed_Cases": 0,
+    "Pending_Cases": 5,
+    "Mean_Relative_Error_Mu_percent": null,
+    "Median_Relative_Error_Mu_percent": null,
+    "Max_Relative_Error_Mu_percent": null,
+    "Mean_Relative_Error_P_rob_percent": null,
+    "Mean_Conservative_Gap_percent": null,
+    "Min_Conservative_Gap_percent": null,
+    "Conservative_Case_Rate": null,
+    "Mu_vs_FE_R2": null,
+    "Mu_vs_FE_RMSE": null,
+    "Mu_vs_FE_MAE": null,
+    "P_rob_vs_FE_RMSE": null,
+    "P_rob_vs_FE_MAE": null,
+    "Mu_vs_FE_Pearson_r": null,
+    "P_rob_vs_FE_Pearson_r": null
+  },
+  "gui_script_path": "/home/rupesh/Saudi/RC_Beam_Mathematics_MDPI_Outputs_20260324_041511/12_gui/rc_beam_optimizer_gui.py",
+  "gui_bundle_path": "/home/rupesh/Saudi/RC_Beam_Mathematics_MDPI_Outputs_20260324_041511/12_gui/rc_beam_gui_runtime_bundle.joblib",
+  "validation_template_path": "/home/rupesh/Saudi/RC_Beam_Mathematics_MDPI_Outputs_20260324_041511/05_results_tables/Tbl_04_11_03_validation_workbook_template.xlsx"
+}
